@@ -5,7 +5,7 @@
 | # | Lab | Statut |
 |---|---|---|
 | 1 | [Terminal & système de fichiers](#lab-1--terminal--système-de-fichiers) | ✅ |
-| 2 | Permissions (`chmod`, `chown`) | ⬜ |
+| 2 | Permissions (`chmod`, `chown`) | ✅ |
 
 ---
 
