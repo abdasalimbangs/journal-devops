@@ -17,14 +17,14 @@ Savoir décoder n'importe quelle ligne de permissions et comprendre pourquoi cer
 ### ✅ Livrable
 
 Tiré de `ls -la /etc/` : quatre fichiers aux permissions bien différentes, dont `/etc/shadow`.
-
-| Fichier | Permissions | Propriétaire / groupe | Propriétaire | Groupe | Autres | Octal |
-|---|---|---|---|---|---|---|
-| `/etc/nftables.conf` | `-rwxr-xr-x` | root / root | lire, modifier, exécuter | lire, exécuter | lire, exécuter | 755 |
-| `/etc/hosts` | `-rw-r--r--` | root / root | lire, modifier | lire seulement | lire seulement | 644 |
-| `/etc/shadow` | `-rw-r-----` | root / shadow | lire, modifier | lire seulement | aucun accès | 640 |
-| `/etc/sudoers` | `-r--r-----` | root / root | lire seulement | lire seulement | aucun accès | 440 |
-
+------------------------------------------------------------------------------------------------------------------------------------
+|        Fichier       | Permissions  | Propriétaire / groupe | Propriétaire             |    Groupe      | Autres         | Octal |
+|----------------------|--------------|-----------------------|--------------------------|----------------|----------------|-------|
+| `/etc/nftables.conf` | `-rwxr-xr-x` | root / root           | lire, modifier, exécuter | lire, exécuter | lire, exécuter | 755   |
+| `/etc/hosts`         | `-rw-r--r--` | root / root           | lire, modifier           | lire seulement | lire seulement | 644   |
+| `/etc/shadow`        | `-rw-r-----` | root / shadow         | lire, modifier           | lire seulement | aucun accès    | 640   |
+| `/etc/sudoers`       | `-r--r-----` | root / root           | lire seulement           | lire seulement | aucun accès    | 440   |
+------------------------------------------------------------------------------------------------------------------------------------
 ### 🧮 Calcul de l'octal
 
 `r` = 4, `w` = 2, `x` = 1, et on additionne par bloc de trois lettres.

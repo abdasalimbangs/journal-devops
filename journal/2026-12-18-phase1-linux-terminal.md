@@ -35,21 +35,21 @@ sauvegarde.sh
 ---
 
 ## Les commandes apprises
-
-| Commande |                 Rôle           |             Exemple                   |
-|----------|--------------------------------|---------------------------------------|
-| `pwd`    | Afficher le dossier où je suis | `pwd` → `/home/bangs-tech`            |
-| `cd`     | Me déplacer (`cd` seul = retour au home, `cd ..` = remonter) | `cd ~boutique` |
-| `ls -la` | Lister en détail, fichiers cachés compris | `ls -la ~/boutique/config` |
-| `ls -R`  | Lister récursivement (chaque sous-dossier) | `ls -R ~/boutique` |
-| `mkdir -p` | Créer un dossier et ses parents, sans erreur s'il existe | `mkdir -p ~/boutique/logs` |
-| `touch` | Créer un fichier vide | `touch ~/boutique/config/app.conf` |
-| `cp` | **Copier** : l'original reste (→ 2 fichiers) | `cp app.conf app.conf.bak` |
-| `mv` | **Déplacer** ou **renommer** : l'original disparaît (→ 1 fichier) | `mv sauvegarde.sh scripts/` |
-| `rm` | Supprimer un fichier (pas de corbeille !) | `rm app.conf.bak` |
-| `rmdir` | Supprimer un dossier **vide** (plus sûr que `rm -r`) | `rmdir ~/logs,` |
-| `rm -ri` | Supprimer un dossier et son contenu, avec confirmation | `rm -ri ~/dossier` |
-
+-----------------------------------------------------------------------------------------------------------------------
+| Commande   |                 Rôle                                              |             Exemple                |
+|------------|-------------------------------------------------------------------|------------------------------------|
+| `pwd`      | Afficher le dossier où je suis                                    | `pwd` → `/home/bangs-tech`         |
+| `cd`       | Me déplacer (`cd` seul = retour au home, `cd ..` = remonter)      | `cd ~boutique`                     |
+| `ls -la`   | Lister en détail, fichiers cachés compris                         | `ls -la ~/boutique/config`         |
+| `ls -R`    | Lister récursivement (chaque sous-dossier)                        | `ls -R ~/boutique`                 |
+| `mkdir -p` | Créer un dossier et ses parents, sans erreur s'il existe          | `mkdir -p ~/boutique/logs`         |
+| `touch`    | Créer un fichier vide                                             | `touch ~/boutique/config/app.conf` |
+| `cp`       | **Copier** : l'original reste (→ 2 fichiers)                      | `cp app.conf app.conf.bak`         |
+| `mv`       | **Déplacer** ou **renommer** : l'original disparaît (→ 1 fichier) | `mv sauvegarde.sh scripts/`        |
+| `rm`       | Supprimer un fichier (pas de corbeille !)                         | `rm app.conf.bak`                  |
+| `rmdir`    | Supprimer un dossier **vide** (plus sûr que `rm -r`)              | `rmdir ~/logs,`                    |
+| `rm -ri`   | Supprimer un dossier et son contenu, avec confirmation            | `rm -ri ~/dossier`                 |
+-----------------------------------------------------------------------------------------------------------------------
 ---
 
 ## Les notions clés
@@ -105,5 +105,5 @@ Aucune pour le moment : tout ce que j'ai pratiqué dans ce chapitre est clair po
 
 ## ⏭️ Prochaine étape
 - [*] Déposer la sortie de `ls -R ~/boutique` dans le devoir 📤 Preuve de mission
-- [ ] Réussir le quiz du chapitre (≥ 80 %)
-- [ ] Chapitre suivant : les **permissions** (`rw-rw-r--`, `chmod`, `chown`)
+- [*] Réussir le quiz du chapitre (≥ 80 %)
+- [*] Chapitre suivant : les **permissions** (`rw-rw-r--`, `chmod`, `chown`)

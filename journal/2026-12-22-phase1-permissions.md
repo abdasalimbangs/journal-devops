@@ -33,23 +33,23 @@ Bonjour depuis mon script
 ---
 
 ## Les commandes apprises
-
-| Commande | Rôle | Exemple |
-|----------|------|---------|
-| `ls -l`  | Afficher les permissions, le propriétaire et le groupe | `ls -l /etc/shadow` |
-| `groups` | Lister les groupes dont je fais partie                 | `groups`            |
-| `head -n` | Afficher les n premières lignes d'un fichier | `head -3 /etc/nftables.conf` |
-| `chmod` (symbolique) | Ajouter (`+`), retirer (`-`) ou fixer (`=`) un droit pour `u`, `g`, `o` ou `a` | `chmod u+x bonjour.sh` |
-| `chmod` (octal) | Fixer tous les droits d'un coup | `chmod 764 bonjour.sh` |
-| `chown` | Changer le propriétaire et le groupe (demande `sudo`) | `sudo chown root:root bonjour.sh` |
-| `sudo` | Lancer **une seule** commande en tant que root | `sudo cat /etc/sudoers` |
-| `visudo` | Modifier `/etc/sudoers` sans risque (vérifie la syntaxe) | `sudo visudo` |
-| `groupadd` | Créer un groupe | `sudo groupadd devs` |
-| `useradd -m` | Créer un utilisateur et son dossier personnel | `sudo useradd -m testuser` |
-| `usermod -aG` | **Ajouter** un utilisateur à un groupe, sans lui retirer les autres | `sudo usermod -aG devs testuser` |
-| `grep` | Chercher une ligne dans un fichier | `grep devs /etc/group` |
-| `sudo -u` | Lancer une commande **en tant qu'un autre utilisateur** | `sudo -u testuser ls config` |
-
+--------------------------------------------------------------------------------------------------------------------------------------------
+|      Commande        |                              Rôle                                              |                  Exemple         |
+|----------------------|--------------------------------------------------------------------------------|----------------------------------|
+| `ls -l`              | Afficher les permissions, le propriétaire et le groupe                         | `ls -l /etc/shadow`              |
+| `groups`             | Lister les groupes dont je fais partie                                         | `groups`                         |
+| `head -n`            | Afficher les n premières lignes d'un fichier                                   | `head -3 /etc/nftables.conf`     |
+| `chmod` (symbolique) | Ajouter (`+`), retirer (`-`) ou fixer (`=`) un droit pour `u`, `g`, `o` ou `a` | `chmod u+x bonjour.sh`           |
+| `chmod` (octal)      | Fixer tous les droits d'un coup                                                | `chmod 764 bonjour.sh`           |
+| `chown`              | Changer le propriétaire et le groupe (demande `sudo`)                          | `sudo chown root:root bonjour.sh`|
+| `sudo`               | Lancer **une seule** commande en tant que root                                 | `sudo cat /etc/sudoers`          |
+| `visudo`             | Modifier `/etc/sudoers` sans risque (vérifie la syntaxe)                       | `sudo visudo`                    |
+| `groupadd`           | Créer un groupe                                                                | `sudo groupadd devs`             |
+| `useradd -m`         | Créer un utilisateur et son dossier personnel                                  | `sudo useradd -m testuser`       |
+| `usermod -aG`        | **Ajouter** un utilisateur à un groupe, sans lui retirer les autres            | `sudo usermod -aG devs testuser` |
+| `grep`               | Chercher une ligne dans un fichier                                             | `grep devs /etc/group`           |
+| `sudo -u`            | Lancer une commande **en tant qu'un autre utilisateur**                        | `sudo -u testuser ls config`     |
+--------------------------------------------------------------------------------------------------------------------------------------------
 ---
 
 ## Les notions clés
@@ -83,12 +83,13 @@ Linux se pose les questions **dans l'ordre** et applique **un seul bloc**, le pr
 
 ### Les droits sur un dossier
 Sur un dossier, les lettres n'ont pas le même sens que sur un fichier :
-
-| Droit | Sur un dossier |
-|---|---|
-| `r` | lister les noms (`ls`) |
-| `w` | créer ou supprimer des fichiers dedans |
-| `x` | entrer et traverser (`cd`, accéder aux fichiers) |
+------------------------------------------------------------
+| Droit |                 Sur un dossier                   |
+|-------|--------------------------------------------------|
+| `r`   | lister les noms (`ls`)                           |
+| `w`   | créer ou supprimer des fichiers dedans           |
+| `x`   | entrer et traverser (`cd`, accéder aux fichiers) |
+------------------------------------------------------------
 
 - `x` sans `r` : je peux faire `cd`, mais pas `ls`.
 - `r` sans `x` : je vois les noms, mais je ne peux pas entrer.
