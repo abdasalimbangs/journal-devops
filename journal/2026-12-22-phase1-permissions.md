@@ -57,9 +57,9 @@ Bonjour depuis mon script
 ### Lire une ligne de permissions
 
 ```
--  rwx   rw-   r--   bangs-tech  bangs-tech  bonjour.sh
-   └┬┘   └┬┘   └┬┘   └────┬───┘  └────┬───┘
- propriétaire groupe autres  propriétaire   groupe
+-   rwx       rw-       r--      bangs-tech     bangs-tech  bonjour.sh
+    └┬┘       └┬┘       └┬┘      └────┬───┘     └────┬───┘
+propriétaire  groupe   autres   propriétaire      groupe
 ```
 
 - `r` = lire, `w` = modifier, `x` = exécuter, `-` = pas le droit.
@@ -183,3 +183,4 @@ Aucune pour le moment. Au départ, je trouvais injuste de ne pas être root sur 
 - [x] Quiz du chapitre : environ 4/8 au premier passage (objectif ≥ 80 % non atteint), puis rattrapage réussi (3/3). Points à surveiller : le bloc unique et les dossiers parents.
 - [ ] Rendre l'exercice noté avant le **10 janvier 2027, 23h59**
 - [ ] Chapitre suivant : **systemd** (services)
+
