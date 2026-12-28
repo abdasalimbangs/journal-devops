@@ -23,8 +23,6 @@ apt install -y nginx
 
 `apt update` met à jour la liste des logiciels disponibles. `apt install -y nginx` installe Nginx, et `-y` répond « oui » automatiquement.
 
-📷 _Capture : installation_
-
 ## 3. État normal (avant la panne)
 
 ```bash
@@ -43,8 +41,6 @@ Server: nginx/1.24.0 (Ubuntu)
 
 `active (running)` : le service tourne en ce moment. `enabled` : il démarrera tout seul au prochain démarrage de la machine. `200 OK` : le serveur répond correctement à la demande de page.
 
-📷 _Capture : état normal_
-
 ## 4. La panne
 
 ```bash
@@ -57,8 +53,6 @@ curl: (7) Failed to connect to localhost port 80 after 0 ms: Couldn't connect to
 ```
 
 Le site ne répond plus : la connexion au port 80 est impossible, car plus aucun programme n'écoute sur ce port. Un visiteur verrait une erreur de connexion dans son navigateur.
-
-📷 _Capture : panne_
 
 ## 5. Diagnostic
 
@@ -75,8 +69,6 @@ systemctl status nginx --no-pager
 ```
 
 `inactive (dead)` : le service est arrêté depuis 15:49:46. Il reste `enabled`, il redémarrerait donc avec la machine. `status=0/SUCCESS` indique que le processus s'est terminé proprement, sans erreur.
-
-📷 _Capture : status pendant la panne_
 
 ### 5.2 Les logs
 
@@ -95,8 +87,6 @@ Dec 28 15:49:46 ubuntu systemd[1]: Stopped nginx.service - A high performance we
 ```
 
 `-u nginx` n'affiche que les logs du service Nginx. Les lignes importantes sont `Stopping`, `Deactivated successfully` et `Stopped` à 15:49:46. `history` montre la commande d'arrêt qui a été tapée dans le terminal.
-
-📷 _Capture : logs_
 
 ## 6. Cause
 
@@ -121,8 +111,6 @@ Dec 28 16:02:24 ubuntu systemd[1]: Started nginx.service - A high performance we
 ```
 
 Le service est de nouveau `active (running)`, avec un nouveau PID (34236 au lieu de 9309). `curl` renvoie `200 OK` et les logs montrent `Started` à 16:02:24. Le service a été indisponible 12 minutes et 38 secondes.
-
-📷 _Capture : après réparation_
 
 ## 8. Réflexe à retenir
 

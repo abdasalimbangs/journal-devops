@@ -6,7 +6,7 @@
 **Mission :** Lab 3 — traquer et arrêter un processus, vérifier un service et lire ses logs. Ensuite, atelier `journalctl` et exercice noté : diagnostiquer un service en panne.
 **Statut :** ✅ Lab 3 terminé
 ✅ Atelier `journalctl` pratiqué
-⏳ Exercice noté : livret rédigé, captures à ajouter ([`exercice-note-diagnostic-nginx.md`](../labs/phase-1-linux-systeme/exercice-note-diagnostic-nginx.md), à rendre le 17 janvier 2027)
+✅ Exercice noté : livret rédigé ([`exercice-note-diagnostic-nginx.md`](../labs/phase-1-linux-systeme/exercice-note-diagnostic-nginx.md), à rendre le 17 janvier 2027)
 
 ---
 
@@ -94,7 +94,6 @@ Savoir quelle commande de logs utiliser, et repérer les lignes importantes parm
 
 ## ⏭️ Prochaine étape
 
-- [ ] Ajouter les captures au livret Nginx
 - [ ] Rendre l'exercice noté avant le **17 janvier 2027, 23h59**
 - [ ] Passer le vrai quiz du chapitre
 - [ ] Ajouter le Lab 3 dans le README de la phase 1
