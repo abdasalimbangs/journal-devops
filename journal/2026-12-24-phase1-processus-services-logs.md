@@ -95,6 +95,7 @@ Savoir quelle commande de logs utiliser, et repérer les lignes importantes parm
 ## ⏭️ Prochaine étape
 
 - [ ] Rendre l'exercice noté avant le **17 janvier 2027, 23h59**
-- [ ] Passer le vrai quiz du chapitre
+- [x] Quiz du chapitre 2 : 100 %
+- [ ] Commencer le chapitre 3 : manipuler le texte et automatiser
 - [x] Ajouter le Lab 3 dans le README de la phase 1
 - [ ] Examiner le conteneur Docker qui redémarre
