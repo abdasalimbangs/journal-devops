@@ -96,5 +96,5 @@ Savoir quelle commande de logs utiliser, et repérer les lignes importantes parm
 
 - [ ] Rendre l'exercice noté avant le **17 janvier 2027, 23h59**
 - [ ] Passer le vrai quiz du chapitre
-- [ ] Ajouter le Lab 3 dans le README de la phase 1
+- [x] Ajouter le Lab 3 dans le README de la phase 1
 - [ ] Examiner le conteneur Docker qui redémarre

@@ -6,6 +6,7 @@
 |---|---|---|
 | 1 | [Terminal & système de fichiers](#lab-1--terminal--système-de-fichiers) | ✅ |
 | 2 | Permissions (`chmod`, `chown`) | ✅ |
+| 3 | [Processus, services & logs](#lab-3--processus-services--logs) | ✅ |
 
 ---
 
@@ -116,3 +117,31 @@ sauvegarde.sh
 ### 🔗 Voir aussi
 
 - Journal : [2026-12-18 — Terminal & système de fichiers](../../journal/2026-12-18-phase1-linux-terminal.md)
+
+---
+
+## Lab 3 : Processus, services & logs
+
+### 🎯 Objectif
+
+Reprendre la main sur une machine Linux : trouver et arrêter un processus, vérifier l'état d'un service et lire ses logs.
+
+### 📋 Énoncé
+
+Sur le terminal Ubuntu de Killercoda, simuler un processus qui traîne et reprendre la main :
+
+1. `sleep 600 &` : lancer une tâche en arrière-plan.
+2. `ps aux | grep sleep` : trouver son PID.
+3. `kill <PID>` : l'arrêter (remplacer `<PID>` par le numéro trouvé).
+4. `ps aux | grep sleep` : confirmer qu'elle a disparu.
+5. `journalctl -n 20 --no-pager` ou `tail -n 20 /var/log/syslog` : lire les derniers événements système.
+6. `systemctl status cron -n 2` puis `journalctl -u cron -n 5 --no-pager` : vérifier un service et lire ses derniers logs.
+
+Le service `cron` tourne déjà sur la machine. `nginx` n'est pas installé : l'exercice noté le fait installer.
+
+**Livrable :** `ps` avant et après l'arrêt du processus, le statut d'un service et ses derniers logs.
+
+### 🔗 Voir aussi
+
+- Journal : [2026-12-24 — Processus, services et logs](../../journal/2026-12-24-phase1-processus-services-logs.md)
+- Exercice noté : [diagnostiquer un service en panne](exercice-note-diagnostic-nginx.md)
